@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 1,
+    "duration": 15.84,
+    "file": "vo_scene_1.mp3"
+  },
+  {
+    "scene": 2,
+    "duration": 22.008,
+    "file": "vo_scene_2.mp3"
+  },
+  {
+    "scene": 3,
+    "duration": 20.04,
+    "file": "vo_scene_3.mp3"
+  },
+  {
+    "scene": 4,
+    "duration": 21.192,
+    "file": "vo_scene_4.mp3"
+  },
+  {
+    "scene": 5,
+    "duration": 20.232,
+    "file": "vo_scene_5.mp3"
+  },
+  {
+    "scene": 6,
+    "duration": 15.456,
+    "file": "vo_scene_6.mp3"
+  }
+]
